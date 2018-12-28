@@ -1,0 +1,1 @@
+Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
