@@ -2,5 +2,6 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 
 ## Currently available analyzers
 
-* [[FL0001]] `AsyncWorkItem.Current` must only be used in methods that return `IEnumerable`.
+* [[FL0001]] `AsyncWorkItem.Current` must only be used in methods that return `IEnumerable`
 * [[FL0002]] Optional `StringComparison` arguments must always be specified
+* [[FL0003]] `UntilCanceled()` may only be used in methods that return `IEnumerable<AsyncAction>`
