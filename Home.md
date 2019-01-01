@@ -6,3 +6,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0002]] Optional `StringComparison` arguments must always be specified
 * [[FL0003]] `UntilCanceled()` may only be used in methods that return `IEnumerable<AsyncAction>`
 * [[FL0004]] Use `operator==` or a non-ordinal `StringComparison`
+* [[FL0005]] Avoid `ToReadOnlyCollection` in constructors
