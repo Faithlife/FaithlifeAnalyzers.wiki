@@ -8,3 +8,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0004]] Use `operator==` or a non-ordinal `StringComparison`
 * [[FL0005]] Avoid `ToReadOnlyCollection` in constructors
 * [[FL0006]] Optional `IComparer<string>` arguments must always be specified
+* [[FL0007]] Avoid `$` in interpolated strings
