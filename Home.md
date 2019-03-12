@@ -11,3 +11,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0007]] Avoid `$` in interpolated strings
 * [[FL0008]] `WorkState.None` and `WorkState.ToDo` must not be used when an `IWorkState` is available.
 * [[FL0009]] Prefer `""` over `string.Empty`.
+* [[FL0010]] Prefer modern language features over `IfNotNull`.
