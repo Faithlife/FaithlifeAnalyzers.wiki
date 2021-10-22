@@ -12,3 +12,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0008]] `WorkState.None` and `WorkState.ToDo` must not be used when an `IWorkState` is available.
 * [[FL0009]] Prefer `""` over `string.Empty`.
 * [[FL0010]] Prefer modern language features over `IfNotNull`.
+* [[FL0011]] `GetOrAddValue` should not be used with `ConcurrentDictionary`.
