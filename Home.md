@@ -13,3 +13,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0009]] Prefer `""` over `string.Empty`.
 * [[FL0010]] Prefer modern language features over `IfNotNull`.
 * [[FL0011]] `GetOrAddValue` should not be used with `ConcurrentDictionary`.
+* [[FL0012]] `DbConnector.Command` should not be used with an interpolated string.
