@@ -18,3 +18,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0014]] Interpolated strings should not be used without interpolation
 * [[FL0015]] Prefer null-conditional operators over ternaries
 * [[FL0016]] Verbatim strings should only be used with certain special characters
+* [[FL0017]] Do not use a switch expression on a constant value
