@@ -22,3 +22,5 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0018]] Prefer string interpolation over `FormatInvariant`
 * [[FL0019]] Local Functions as Event Handlers
 * [[FL0020]] Lambda Expressions as Event Handlers
+* [[FL0021]] Use null propagation
+* [[FL0022]] Use AsyncMethodContext.WorkState
