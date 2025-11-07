@@ -24,3 +24,4 @@ Faithlife.Analyzers contains the C# Roslyn analyzers used at Faithlife.
 * [[FL0020]] Lambda Expressions as Event Handlers
 * [[FL0021]] Use null propagation
 * [[FL0022]] Use AsyncMethodContext.WorkState
+* [[FL0023]] Replace obsolete Logos.Common.Logging.Extensions extension methods
